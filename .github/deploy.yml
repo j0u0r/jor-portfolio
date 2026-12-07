@@ -19,7 +19,7 @@ concurrency:
 
 env:
   # The folder (inside the repo) that holds package.json. Change it if you rename the folder.
-  APP_DIR: jordan-lee-portfolio
+  APP_DIR: jor-portfolio
 
 jobs:
   deploy:
