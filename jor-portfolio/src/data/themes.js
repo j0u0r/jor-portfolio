@@ -4,9 +4,9 @@ export const THEMES = [
   { id: "blue", label: "blue" }, // dark grey + light/blue (main theme)
   { id: "forest", label: "forest" }, // dark grey + light/forest green
   { id: "cyberpunk", label: "cyberpunk" },
+  { id: "blossom", label: "blossom" }, // pink + purple
   { id: "dark", label: "dark" },
   { id: "light", label: "light" },
-  { id: "blossom", label: "pink" }, // pink + purple
 ];
 
 export const DEFAULT_THEME = THEMES[0].id;
