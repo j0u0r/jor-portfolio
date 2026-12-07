@@ -37,11 +37,11 @@
   Themes. <html data-theme="…"> picks one (see src/hooks/useTheme.js), and any
   element with data-theme gets that theme's colours too (the switcher's swatch uses this).
 */
-[data-theme="slate"] {
+[data-theme="blue"] {
   --color-ink: #0b1631;        /* page background */
   --color-fg: #e6ebf2;         /* text */
-  --color-accent: #778899;     /* buttons, highlights, nav underline */
-  --color-secondary: #a7b6c9;  /* links and the second background glow */
+  --color-accent: #06b6d4;     /* buttons, highlights, nav underline */
+  --color-secondary: #778899;  /* links and the second background glow */
   --color-shade: #040a17;      /* darkening at the screen edges */
 }
 [data-theme="forest"] {

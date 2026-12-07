@@ -3,14 +3,15 @@
  * Replace the [placeholder] text with your own details.
  */
 
-// Your photo: put it in src/assets (e.g. src/assets/me.jpg), import it like this
+// Your photo: put it in src/assets (e.g. src/assets/me.jpg), then replace the
+// `const photo = null;` line below with:
 //   import photo from "../assets/me.jpg";
-// and set `photo: photo` below. While it's null, a placeholder silhouette is shown.
+// While it's null, a placeholder silhouette is shown.
 const photo = null;
 
 export const PROFILE = {
   name: "Jordan Lee",
-  tagline: "[Your one-line intro: what you study or build, and what you're excited about.]",
+  tagline: "A Computer Science undergrad in SIT, Singapore. I love (mostly) anything related to computers :D",
   photo,
 
   // Start page typewriter: "hello there! :)" in different languages
@@ -28,11 +29,22 @@ export const PROFILE = {
   ],
 
   about: {
-    biography: [
-      "[Paragraph 1: who you are, where you're based, and what you're studying or working on.]",
-      "[Paragraph 2: what got you into building things, and the kind of problems you like solving.]",
-      "[Paragraph 3 (optional): what you're looking for next: internships, projects, collaborations.]",
-    ],
+    // Shown in this order: introduction → personality → education
+    biography: {
+      introduction: [
+        "[Paragraph 1: who you are, where you're based, and what you're studying or working on.]",
+        "[Paragraph 2: what got you into building things, and the kind of problems you like solving.]",
+        "[Paragraph 3 (optional): what you're looking for next: internships, projects, collaborations.]",
+      ],
+      personality: ["[Trait]", "[Trait]", "[Trait]"],
+      education: [
+        { qualification: "Bachelor of Science with Honours in Computing Science", school: "Singapore Institute of Technology", period: "[2026 – Present]", text: "Currently in Year 1 Trimester 2!" },
+        { qualification: "Diploma in Infocomm Security Management", school: "Singapore Polytechnic", period: "[2020 – 2023]", text: "Graduated with GPA of 3.42!" },
+        { qualification: "Polytechnic Foundation Program", school: "Singapore Polytechnic", period: "[2019 – 2020]", text: "Completed with GPA of 3.66!" },
+        { qualification: "GCE 'N' Levels", school: "Kuo Chuan Presbyterian Secondary School", period: "[2015 – 2018]", text: "Achieved Top Scorer with EMB3 score of 5!" },
+        { qualification: "PSLE", school: "Balestier Hill Primary School", period: "[2008 – 2014]", text: "Achieved PSLE score of 186!" },
+      ],
+    },
 
     // Jobs, internships, volunteering, projects…
     experiences: [
@@ -48,14 +60,13 @@ export const PROFILE = {
         group: "Languages",
         subgroups: [
           { group: "Programming", items: ["[Language]", "[Language]", "[Language]", "[Language]"] },
-          { group: "Natural", items: ["[Language]", "[Language]", "[Language]"] },
+          { group: "Natural", items: ["English", "Chinese"] },
         ],
       },
       { group: "Frameworks", items: ["[Skill]", "[Skill]", "[Skill]"] },
       { group: "Tools", items: ["[Skill]", "[Skill]", "[Skill]", "[Skill]"] },
       { group: "Administrative", items: ["[Skill]", "[Skill]", "[Skill]"] },
       { group: "Communications", items: ["[Skill]", "[Skill]", "[Skill]"] },
-      { group: "Personality", items: ["[Trait]", "[Trait]", "[Trait]"] },
       { group: "Others", items: ["[Skill]", "[Skill]"] },
       { group: "In Progress!", inProgress: true, items: ["[Currently learning]", "[Currently learning]"] },
     ],
@@ -80,7 +91,7 @@ export const PROFILE = {
   },
 
   connect: {
-    email: "your.email@example.com",
+    email: "joo0u0oor@gmail.com",
     linkedin: { url: "", ready: false }, // set ready: true and add the url when your profile is done
   },
 

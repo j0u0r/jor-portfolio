@@ -24,7 +24,7 @@ export default function About() {
           <Reveal className="md:hidden">
             <ProfilePicture small />
           </Reveal>
-          <Heading eyebrow="// about me" title="about!" />
+          <Heading eyebrow="// about me" title="Jordan Lee Jia Jun, 李家俊" />
         </div>
         <AboutTabs />
       </div>

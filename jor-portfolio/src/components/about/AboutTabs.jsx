@@ -11,7 +11,7 @@ import { PROFILE } from "../../data/profile";
 
 const { about } = PROFILE;
 const TABS = [
-  { id: "biography", content: <Biography paragraphs={about.biography} /> },
+  { id: "biography", content: <Biography {...about.biography} /> },
   { id: "experiences", content: <Timeline items={about.experiences} /> },
   { id: "skills", content: <Skills groups={about.skills} /> },
   { id: "leadership", content: <Timeline items={about.leadership} /> },

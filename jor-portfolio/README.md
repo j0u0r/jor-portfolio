@@ -38,6 +38,7 @@ Everything personal lives in that one file:
 | `photo` | Put a picture in `src/assets/` (e.g. `me.jpg`), import it at the top of the file and set `photo` |
 | `greetings` | The typewriter phrases and their language labels |
 | `about.biography / experiences / skills / leadership / awards` | The five tabs on about! |
+| `about.biography` | `introduction` paragraphs, `personality` traits (shown as pills) and `education` entries (shown as a timeline), in that order |
 | `about.skills` | Groups in display order. A group can have `subgroups` (Languages → Programming / Natural); `inProgress: true` gives the hand-written "In Progress!" style |
 | `github.username` | Your GitHub username. Public, non-fork repos load into the code! carousel |
 | `github.featured` / `github.hidden` | Repo names to pin first / leave out |
