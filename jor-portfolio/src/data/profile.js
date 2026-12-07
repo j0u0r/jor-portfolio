@@ -74,7 +74,7 @@ export const PROFILE = {
 
   github: {
     // Your GitHub username. While this is empty, the carousel shows example cards.
-    username: "",
+    username: "j0u0r",
     featured: [], // repo names to show first, e.g. ["my-best-project"]
     hidden: [], // repo names to leave out
   },
