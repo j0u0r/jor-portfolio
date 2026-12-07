@@ -140,3 +140,11 @@ body {
 .repo-carousel .swiper-slide {
   width: auto;
 }
+
+/* The section swiper's fade effect sets pointer-events: none on every nested
+   slide except the active one, which made only the leftmost repo card
+   clickable. Re-enable clicks for all repo cards, but only while the code
+   section is the active section. */
+.swiper-fade .swiper-slide-active .repo-carousel .swiper-slide {
+  pointer-events: auto;
+}
