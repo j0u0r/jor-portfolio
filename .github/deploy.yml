@@ -1,4 +1,5 @@
 # Builds the site and publishes it to GitHub Pages on every push to main.
+# This file must live at the TOP of the repo: <repo>/.github/workflows/deploy.yml
 # One-time setup: repo Settings → Pages → Source: "GitHub Actions".
 name: Deploy to GitHub Pages
 
@@ -16,18 +17,26 @@ concurrency:
   group: pages
   cancel-in-progress: true
 
+env:
+  # The folder (inside the repo) that holds package.json. Change it if you rename the folder.
+  APP_DIR: jordan-lee-portfolio
+
 jobs:
   deploy:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ${{ env.APP_DIR }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: npm
+          cache-dependency-path: ${{ env.APP_DIR }}/package-lock.json
       - id: pages
         uses: actions/configure-pages@v6
       - run: npm ci
@@ -38,6 +47,6 @@ jobs:
           BASE_PATH: ${{ steps.pages.outputs.base_path }}/
       - uses: actions/upload-pages-artifact@v5
         with:
-          path: ./dist
+          path: ${{ env.APP_DIR }}/dist
       - id: deployment
         uses: actions/deploy-pages@v5
