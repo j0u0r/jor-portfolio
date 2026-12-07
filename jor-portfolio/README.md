@@ -92,8 +92,15 @@ The carousel calls the public GitHub API from the visitor's browser
 result is cached for the session. If GitHub can't be reached, visitors see a "try again"
 button and a link to your GitHub profile.
 
-## Deploying
+## Deploying to GitHub Pages
 
-`npm run build` outputs a static site in `dist/`. Drag it onto Netlify, or deploy with
-Vercel or GitHub Pages. For GitHub Pages under `username.github.io/repo`, set
-`base: "/repo/"` in `vite.config.js`.
+`.github/workflows/deploy.yml` builds and publishes the site on every push to `main`.
+
+1. On GitHub: **Settings → Pages → Build and deployment → Source: GitHub Actions** (one time).
+2. Push to `main`. Watch it run in the **Actions** tab; the green "deploy" job shows the URL.
+
+The workflow works out the base path itself, so it works for `username.github.io`,
+`username.github.io/<repo>` and custom domains without editing `vite.config.js`.
+
+Elsewhere: `npm run build` outputs a static site in `dist/` that you can drag onto Netlify
+or deploy with Vercel.

@@ -5,6 +5,9 @@ import tailwindcss from "@tailwindcss/vite";
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react(), tailwindcss()],
+  // The URL path the site lives under. The GitHub Pages workflow sets BASE_PATH
+  // (e.g. "/my-repo/"); locally it's just "/".
+  base: process.env.BASE_PATH || "/",
   build: {
     rolldownOptions: {
       output: {

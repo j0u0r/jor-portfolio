@@ -86,7 +86,7 @@ export const PROFILE = {
 
   resume: {
     ready: false, // set to true once public/resume.pdf exists; the nav item unlocks
-    file: "/resume.pdf",
+    file: `${import.meta.env.BASE_URL}resume.pdf`, // = public/resume.pdf, works under any base path
     updated: "[Month Year]",
   },
 };
