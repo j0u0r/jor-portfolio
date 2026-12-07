@@ -1,15 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <!--
-    No background. The rounded-square outline is always white; the J follows the
-    browser's light/dark mode (Chrome, Edge, Firefox. Safari always shows the light version).
-  -->
-  <style>
-    .outline { stroke: #ffffff; }
-    .j { stroke: #111111; }
-    @media (prefers-color-scheme: dark) {
-      .j { stroke: #ffffff; }
-    }
-  </style>
-  <rect class="outline" x="3" y="3" width="58" height="58" rx="15" fill="none" stroke-width="4"/>
-  <path class="j" d="M26 17H42M37 17V38.5A8.5 8.5 0 0 1 20 38.5" fill="none" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- No background: a light slate gray J in a light slate gray rounded-square outline -->
+  <rect x="3" y="3" width="58" height="58" rx="15" fill="none" stroke="#778899" stroke-width="4"/>
+  <path d="M26 17H42M37 17V38.5A8.5 8.5 0 0 1 20 38.5" fill="none" stroke="#778899" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
