@@ -1,5 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <!-- No background: a light slate gray J in a light slate gray rounded-square outline -->
-  <rect x="3" y="3" width="58" height="58" rx="15" fill="none" stroke="#778899" stroke-width="4"/>
-  <path d="M26 17H42M37 17V38.5A8.5 8.5 0 0 1 20 38.5" fill="none" stroke="#778899" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- No background: a light slate gray J in a light slate gray rounded-square outline, both edged in white.
+       Each shape is drawn twice: a wider white stroke underneath, then the gray stroke on top. -->
+  <g fill="none" stroke="#ffffff">
+    <rect x="4" y="4" width="56" height="56" rx="14" stroke-width="8"/>
+    <path d="M26 17H42M37 17V38.5A8.5 8.5 0 0 1 20 38.5" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g fill="none" stroke="#778899">
+    <rect x="4" y="4" width="56" height="56" rx="14" stroke-width="4"/>
+    <path d="M26 17H42M37 17V38.5A8.5 8.5 0 0 1 20 38.5" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
 </svg>

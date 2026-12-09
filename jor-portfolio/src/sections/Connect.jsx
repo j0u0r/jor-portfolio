@@ -14,7 +14,7 @@ export default function Connect() {
       <Heading eyebrow="// let's talk" title="connect!" />
       <Reveal delay={0.15}>
         <p className="mt-5 max-w-lg text-lg font-light text-fg/70">
-          Have a question, an opportunity, or just want to say hi? My inbox is open.
+          Have a question, an opportunity, or just want to say hi? My inboxes are open! :D
         </p>
       </Reveal>
 

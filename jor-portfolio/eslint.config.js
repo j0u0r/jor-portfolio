@@ -7,7 +7,7 @@ import { defineConfig, globalIgnores } from "eslint/config";
 // Same setup as the official Vite React template (create-vite), which ships ESLint
 // with the React Hooks and React Refresh plugins.
 export default defineConfig([
-  globalIgnores(["dist"]),
+  globalIgnores(["dist", "public/live"]),
   {
     files: ["**/*.{js,jsx}"],
     extends: [js.configs.recommended, reactHooks.configs.flat.recommended, reactRefresh.configs.vite],
