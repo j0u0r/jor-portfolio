@@ -90,6 +90,12 @@ export const PROFILE = {
     hidden: [], // repo names to leave out
   },
 
+  // Extra cards for the code! → live! tab that point somewhere outside this website
+  // (another site, a Telegram bot's chat, ...). They're listed together with the
+  // projects found in public/live/, sorted by name.
+  // e.g. { name: "My Other Project", url: "https://example.com" }
+  live: [],
+
   connect: {
     email: "joo0u0oor@gmail.com",
     linkedin: { url: "", ready: false }, // set ready: true and add the url when your profile is done
