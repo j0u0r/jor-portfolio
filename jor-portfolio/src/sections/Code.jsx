@@ -35,7 +35,12 @@ export default function Code() {
   // heading stay put and the live! cards just start higher.
   const wide = useMediaQuery("(min-width: 640px)");
   const controls = (
-    <div className={`flex items-center gap-2 ${wide ? "pb-2" : "mb-4 justify-between"}`}>
+    // On wide screens they stay in the tab row on live! too, just invisible and unclickable, so the row
+    // keeps its height and the arrows stay wired to the carousel
+    <div
+      inert={wide && tab !== 0}
+      className={`flex items-center gap-2 ${wide ? `pb-2 ${tab === 0 ? "" : "invisible"}` : "mb-4 justify-between"}`}
+    >
       <a href={profileUrl} target="_blank" rel="noreferrer" className={`mr-2 inline-flex items-center gap-1.5 font-mono text-xs ${link}`}>
         <FaGithub aria-hidden />
         {username ? `github.com/${username}` : "github.com"} ↗
