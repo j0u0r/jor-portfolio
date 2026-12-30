@@ -15,7 +15,7 @@ export default function LiveProjects() {
           key={p.slug}
           className="flex items-center gap-4 rounded-2xl border border-fg/10 bg-fg/[0.04] p-5 backdrop-blur-sm transition duration-300 hover:border-accent/50 hover:bg-fg/[0.07]"
         >
-          <FiGlobe className="size-6 shrink-0 text-fg/50" aria-hidden />
+          <FiGlobe className="size-6 shrink-0 text-fg/70" aria-hidden />
           <h3 className="min-w-0 flex-1 truncate font-display text-lg font-semibold">{p.name}</h3>
           <a
             href={`${import.meta.env.BASE_URL}live/${p.slug}/index.html`}

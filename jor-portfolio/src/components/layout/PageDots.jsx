@@ -14,7 +14,7 @@ export default function PageDots({ sections, index, goTo }) {
           >
             <span
               className={`font-mono text-[11px] transition duration-300 ${
-                active ? "text-fg/80" : "translate-x-2 text-fg/60 opacity-0 group-hover:translate-x-0 group-hover:opacity-100"
+                active ? "text-fg/90" : "translate-x-2 text-fg/80 opacity-0 group-hover:translate-x-0 group-hover:opacity-100"
               }`}
             >
               {s.label}

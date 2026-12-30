@@ -29,7 +29,7 @@ export default function RepoCarousel({ repos, example, prevEl, nextEl }) {
       role="region"
       aria-label="Repositories"
       onKeyDown={onKeyDown}
-      className="-mx-6 rounded-2xl md:mx-0 md:[mask-image:linear-gradient(to_right,black_85%,transparent)]"
+      className="-mx-6 rounded-2xl md:mx-0"
     >
       <Swiper
         className="repo-carousel !px-6 !pb-4 md:!px-0"

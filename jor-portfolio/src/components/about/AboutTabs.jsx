@@ -32,7 +32,7 @@ export default function AboutTabs() {
           {TABS.map((t) => (
             <Tab
               key={t.id}
-              className="-mb-px shrink-0 rounded-t-lg border-b-2 border-transparent px-1.5 pb-3 pt-1 font-display text-base font-semibold text-fg/50 outline-none transition hover:text-fg/80 data-[focus]:bg-fg/10 data-[focus]:text-fg data-[selected]:border-accent data-[selected]:text-fg"
+              className="-mb-px shrink-0 rounded-t-lg border-b-2 border-transparent px-1.5 pb-3 pt-1 font-display text-base font-semibold text-fg/70 outline-none transition hover:text-fg/90 data-[focus]:bg-fg/10 data-[focus]:text-fg data-[selected]:border-accent data-[selected]:text-fg"
             >
               {t.id}
             </Tab>

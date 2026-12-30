@@ -6,7 +6,7 @@ export default function SkillChips({ items, dashed = false }) {
         <li
           key={i}
           className={`rounded-full border px-3.5 py-1.5 text-sm ${
-            dashed ? "border-dashed border-accent/50 text-fg/80" : "border-fg/15 bg-fg/[0.04] text-fg/85"
+            dashed ? "border-dashed border-accent/50 text-fg/90" : "border-fg/15 bg-fg/[0.04] text-fg/95"
           }`}
         >
           {s}

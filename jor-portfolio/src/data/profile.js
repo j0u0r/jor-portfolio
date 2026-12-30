@@ -54,7 +54,7 @@ export const PROFILE = {
     ],
 
     // Groups show in this order. A group can hold `subgroups` instead of `items`.
-    // `inProgress: true` gives a group the hand-written "In Progress!" style.
+    // `inProgress: true` marks a group as still being learned (bulleted, bold, underlined heading and dashed chips).
     skills: [
       {
         group: "Languages",

@@ -11,7 +11,7 @@ export default function ThemeSwitcher({ className = "" }) {
       onClick={cycle}
       title={`Theme: ${theme.label}. Click for ${next.label}`}
       aria-label={`Theme: ${theme.label}. Switch to ${next.label}`}
-      className={`group flex h-9 items-center gap-2 rounded-full border border-fg/15 pl-2.5 pr-2.5 text-fg/80 transition hover:border-accent hover:text-fg md:pr-3.5 ${className}`}
+      className={`group flex h-9 items-center gap-2 rounded-full border border-fg/15 pl-2.5 pr-2.5 text-fg/90 transition hover:border-accent hover:text-fg md:pr-3.5 ${className}`}
     >
       <IoColorPaletteOutline className="size-[18px] transition group-hover:rotate-12 group-hover:text-accent" aria-hidden />
       {/* A little swatch painted in the current theme's colours */}

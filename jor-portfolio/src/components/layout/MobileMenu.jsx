@@ -37,7 +37,7 @@ export default function MobileMenu({ open, onClose, sections, activeId, goToId }
                         goToId(s.id);
                       }}
                       className={`flex items-center gap-3 font-display text-4xl font-extrabold tracking-tight disabled:cursor-not-allowed ${
-                        s.disabled ? "text-fg/25" : s.id === activeId ? "text-accent" : "text-fg/85"
+                        s.disabled ? "text-fg/25" : s.id === activeId ? "text-accent" : "text-fg/95"
                       }`}
                     >
                       {s.label}

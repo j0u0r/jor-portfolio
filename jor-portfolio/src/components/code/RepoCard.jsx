@@ -11,13 +11,13 @@ export default function RepoCard({ repo, example }) {
         {...linkProps}
         className="group flex h-60 flex-col rounded-2xl border border-fg/10 bg-fg/[0.04] p-6 backdrop-blur-sm transition duration-300 hover:-translate-y-1 hover:border-accent/50 hover:bg-fg/[0.07]"
       >
-        <div className="flex items-center justify-between text-fg/50">
+        <div className="flex items-center justify-between text-fg/70">
           <GoRepo className="size-6" aria-hidden />
           {!example && <FiArrowUpRight className="size-4 transition group-hover:text-accent" aria-hidden />}
         </div>
         <h3 className="mt-4 truncate font-display text-xl font-semibold group-hover:text-accent">{repo.name}</h3>
-        <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-fg/60">{repo.description || "No description yet."}</p>
-        <div className="mt-auto flex items-center gap-4 pt-4 font-mono text-xs text-fg/50">
+        <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-fg/80">{repo.description || "No description yet."}</p>
+        <div className="mt-auto flex items-center gap-4 pt-4 font-mono text-xs text-fg/70">
           {repo.language && (
             <span className="flex items-center gap-1.5">
               <span className="size-2.5 rounded-full" style={{ background: LANG_COLORS[repo.language] ?? "#9ca3af" }} />

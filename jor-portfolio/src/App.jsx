@@ -6,6 +6,8 @@ import Navbar from "./components/layout/Navbar";
 import MobileMenu from "./components/layout/MobileMenu";
 import PageDots from "./components/layout/PageDots";
 import SlideCounter from "./components/layout/SlideCounter";
+import RotateNotice from "./components/layout/RotateNotice";
+import PuzzleBackdrop from "./components/ui/PuzzleBackdrop";
 import Home from "./sections/Home";
 import About from "./sections/About";
 import Code from "./sections/Code";
@@ -49,6 +51,9 @@ export default function App() {
     // reducedMotion="user": people with "reduce motion" on get the fades without the movement
     <MotionConfig reducedMotion="user">
       <div id="app" className="relative h-dvh w-full overflow-hidden bg-ink">
+        {/* Shared by every section (they're see-through), so the pieces travel as you move between them */}
+        <PuzzleBackdrop progress={ACTIVE.length > 1 ? index / (ACTIVE.length - 1) : 1} />
+
         <Navbar
           sections={SECTIONS}
           activeId={IDS[index]}
@@ -96,6 +101,7 @@ export default function App() {
 
         <PageDots sections={ACTIVE} index={index} goTo={goTo} />
         <SlideCounter index={index} total={ACTIVE.length} />
+        <RotateNotice />
       </div>
     </MotionConfig>
   );

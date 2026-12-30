@@ -12,7 +12,7 @@ export default function LinkedInCard({ linkedin }) {
       }`}
     >
       <div className="flex items-center justify-between">
-        <p className="font-mono text-xs text-fg/45">linkedin</p>
+        <p className="font-mono text-xs text-fg/65">linkedin</p>
         {!ready && <SoonBadge className="px-2 py-0.5 text-[10px]" />}
       </div>
       <FaLinkedin className={`mt-4 size-9 ${ready ? "text-secondary" : "text-fg/20"}`} aria-hidden />
@@ -34,7 +34,7 @@ export default function LinkedInCard({ linkedin }) {
             >
               view my profile
             </button>
-            <p className="mt-3 text-sm text-fg/45">Still polishing this one. Check back soon!</p>
+            <p className="mt-3 text-sm text-fg/65">Still polishing this one. Check back soon!</p>
           </>
         )}
       </div>

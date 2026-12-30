@@ -9,7 +9,7 @@ export default function Home({ goToId }) {
   return (
     <Slide id="home" label={`${PROFILE.name}!`} backdrop={<Backdrop tone="home" />} className="flex flex-col justify-center">
       <Reveal>
-        <p className="font-mono text-xs text-fg/50">
+        <p className="font-mono text-xs text-fg/70">
           <span className="text-accent">~/{PROFILE.name.toLowerCase().replace(/\s+/g, "-")}</span> $ say hello
         </p>
       </Reveal>
@@ -17,7 +17,7 @@ export default function Home({ goToId }) {
       <Greeting greetings={PROFILE.greetings} />
 
       <Reveal delay={0.25}>
-        <p className="mt-10 max-w-xl text-lg font-light text-fg/75 md:text-xl">
+        <p className="mt-10 max-w-xl text-lg font-light text-fg/90 md:text-xl">
           I'm <span className="font-medium text-fg">{PROFILE.name}</span>. {PROFILE.tagline}
         </p>
       </Reveal>

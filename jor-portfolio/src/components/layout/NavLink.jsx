@@ -19,7 +19,7 @@ export default function NavLink({ section, active, onClick, children }) {
       onClick={onClick}
       aria-current={active ? "page" : undefined}
       className={`relative px-4 font-display text-[17px] font-semibold transition-colors duration-300 ${
-        active ? "text-fg" : "text-fg/55 hover:text-fg/90"
+        active ? "text-fg" : "text-fg/75 hover:text-fg/90"
       }`}
     >
       {section.label}

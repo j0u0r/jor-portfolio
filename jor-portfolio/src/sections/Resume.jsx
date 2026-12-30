@@ -14,7 +14,7 @@ export default function Resume() {
     <Slide id="resume" label="resume!" backdrop={<Backdrop tone="resume" />} className="flex flex-col justify-center">
       <Heading eyebrow="// the one-page version" title="resume!" />
       <Reveal delay={0.15}>
-        <p className="mt-5 max-w-lg text-lg font-light text-fg/70">Everything above, condensed into a single PDF.</p>
+        <p className="mt-5 max-w-lg text-lg font-light text-fg/85">Everything above, condensed into a single PDF.</p>
       </Reveal>
       <Reveal delay={0.25} className="mt-10">
         <ResumeCard file={file} fileName={fileName} updated={updated} />

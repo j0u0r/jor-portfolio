@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { useMediaQuery } from "usehooks-ts";
 import { Tab, TabGroup, TabList, TabPanel, TabPanels } from "@headlessui/react";
 import { FaGithub } from "react-icons/fa6";
 import Slide from "../components/ui/Slide";
@@ -28,6 +29,26 @@ export default function Code() {
   const list = status === "unset" ? EXAMPLE_REPOS : repos;
   const link = "text-secondary underline-offset-4 hover:underline";
 
+  // github! controls. Beside the tabs on wider screens; on phones they'd wrap onto a second line of the
+  // tab row (making it taller on github! than on live!, which shifted the heading), so there they sit at
+  // the top of the github! panel instead. The panels share one grid cell, so the tab row and the
+  // heading stay put and the live! cards just start higher.
+  const wide = useMediaQuery("(min-width: 640px)");
+  const controls = (
+    <div className={`flex items-center gap-2 ${wide ? "pb-2" : "mb-4 justify-between"}`}>
+      <a href={profileUrl} target="_blank" rel="noreferrer" className={`mr-2 inline-flex items-center gap-1.5 font-mono text-xs ${link}`}>
+        <FaGithub aria-hidden />
+        {username ? `github.com/${username}` : "github.com"} ↗
+      </a>
+      {list.length > 0 && (
+        <div className="flex gap-2">
+          <CarouselArrow dir={-1} ref={setPrevEl} />
+          <CarouselArrow dir={1} ref={setNextEl} />
+        </div>
+      )}
+    </div>
+  );
+
   return (
     <Slide id="code" label="code!" backdrop={<Backdrop tone="code" />} className="flex flex-col justify-center">
       <Heading eyebrow="// things i've built" title="code!" />
@@ -38,26 +59,14 @@ export default function Code() {
             {TABS.map((t) => (
               <Tab
                 key={t}
-                className="-mb-px shrink-0 rounded-t-lg border-b-2 border-transparent px-1.5 pb-3 pt-1 font-display text-base font-semibold text-fg/50 outline-none transition hover:text-fg/80 data-[focus]:bg-fg/10 data-[focus]:text-fg data-[selected]:border-accent data-[selected]:text-fg"
+                className="-mb-px shrink-0 rounded-t-lg border-b-2 border-transparent px-1.5 pb-3 pt-1 font-display text-base font-semibold text-fg/70 outline-none transition hover:text-fg/90 data-[focus]:bg-fg/10 data-[focus]:text-fg data-[selected]:border-accent data-[selected]:text-fg"
               >
                 {t}
               </Tab>
             ))}
           </TabList>
 
-          {/* github! controls. Kept mounted (just hidden) so the carousel's arrow wiring survives tab switches */}
-          <div className={`items-center gap-2 pb-2 ${tab === 0 ? "flex" : "hidden"}`}>
-            <a href={profileUrl} target="_blank" rel="noreferrer" className={`mr-2 inline-flex items-center gap-1.5 font-mono text-xs ${link}`}>
-              <FaGithub aria-hidden />
-              {username ? `github.com/${username}` : "github.com"} ↗
-            </a>
-            {list.length > 0 && (
-              <>
-                <CarouselArrow dir={-1} ref={setPrevEl} />
-                <CarouselArrow dir={1} ref={setNextEl} />
-              </>
-            )}
-          </div>
+          {wide && controls}
         </Reveal>
 
         <Reveal delay={0.25} className="mt-6 md:mt-8">
@@ -65,6 +74,8 @@ export default function Code() {
               always as tall as the taller one and the heading doesn't move when switching tabs */}
           <TabPanels className="grid grid-cols-[minmax(0,1fr)]">
             <TabPanel static inert={tab !== 0} className={`min-w-0 outline-none [grid-area:1/1] ${tab === 0 ? "" : "invisible"}`}>
+              {!wide && controls}
+
               {status === "unset" && (
                 <p className="mb-4 font-mono text-xs text-accent/80">example cards: add your GitHub username in src/data/profile.js</p>
               )}

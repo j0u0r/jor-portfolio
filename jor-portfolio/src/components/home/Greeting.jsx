@@ -54,7 +54,7 @@ export default function Greeting({ greetings }) {
       </Reveal>
 
       <Reveal delay={0.15}>
-        <p aria-hidden className="mt-4 h-5 font-mono text-xs text-fg/45">
+        <p aria-hidden className="mt-4 h-5 font-mono text-xs text-fg/65">
           <span key={index} className="inline-block animate-fade-in">
             ↳ {greetings[index].lang}
           </span>

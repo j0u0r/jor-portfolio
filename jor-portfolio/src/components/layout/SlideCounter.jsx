@@ -11,7 +11,7 @@ export default function SlideCounter({ index, total }) {
           style={{ width: `${((index + 1) / total) * 100}%` }}
         />
       </span>
-      <span className="font-mono text-xs text-fg/40">{String(total).padStart(2, "0")}</span>
+      <span className="font-mono text-xs text-fg/55">{String(total).padStart(2, "0")}</span>
     </div>
   );
 }

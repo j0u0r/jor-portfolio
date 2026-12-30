@@ -26,7 +26,7 @@ export default function EmailCard({ email }) {
 
   return (
     <div className="h-full rounded-3xl border border-fg/10 bg-fg/[0.04] p-6 backdrop-blur-sm md:p-8">
-      <p className="flex items-center gap-2 font-mono text-xs text-fg/45">
+      <p className="flex items-center gap-2 font-mono text-xs text-fg/65">
         <FiMail aria-hidden /> email
       </p>
       <p id="connect-email" className="mt-3 select-all break-all font-display text-2xl font-semibold text-accent md:text-4xl">

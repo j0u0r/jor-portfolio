@@ -6,7 +6,7 @@ export default function Awards({ items }) {
           <span className="w-16 shrink-0 font-mono text-xs tabular-nums text-accent">{a.year}</span>
           <div>
             <h3 className="font-display text-lg font-semibold">{a.title}</h3>
-            <p className="text-sm text-fg/55">{a.issuer}</p>
+            <p className="text-sm text-fg/75">{a.issuer}</p>
           </div>
         </li>
       ))}

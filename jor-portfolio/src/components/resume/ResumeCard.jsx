@@ -13,7 +13,7 @@ export default function ResumeCard({ file, fileName, updated }) {
       </span>
       <span>
         <span className="block font-display text-2xl font-semibold group-hover:text-accent">download resume</span>
-        <span className="mt-1 block font-mono text-xs text-fg/45">updated {updated}</span>
+        <span className="mt-1 block font-mono text-xs text-fg/65">updated {updated}</span>
       </span>
       <FiDownload className="ml-4 size-6 text-accent transition group-hover:translate-y-0.5" aria-hidden />
     </a>

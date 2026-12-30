@@ -27,16 +27,6 @@ export default function Backdrop({ tone = "home" }) {
         animate={{ scale: active ? 1 : 1.12 }}
         transition={active ? { duration: 2.4, ease: [0.16, 1, 0.3, 1] } : { duration: 0, delay: 1.1 }}
       />
-      {/* Dot grid, fading out toward the edges */}
-      <div
-        className="absolute inset-0 opacity-40"
-        style={{
-          backgroundImage: "radial-gradient(color-mix(in oklab, var(--color-fg) 18%, transparent) 1px, transparent 1.2px)",
-          backgroundSize: "28px 28px",
-          maskImage: "radial-gradient(80% 70% at 50% 50%, black 30%, transparent 100%)",
-          WebkitMaskImage: "radial-gradient(80% 70% at 50% 50%, black 30%, transparent 100%)",
-        }}
-      />
       <div className="grain absolute inset-0" />
       <div
         className="absolute inset-0"

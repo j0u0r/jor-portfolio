@@ -2,7 +2,7 @@
 export default function SoonBadge({ className = "" }) {
   return (
     <span
-      className={`rounded-full border border-fg/15 px-1.5 py-px font-mono text-[9px] font-normal uppercase tracking-wider text-fg/45 ${className}`}
+      className={`rounded-full border border-fg/15 px-1.5 py-px font-mono text-[9px] font-normal uppercase tracking-wider text-fg/65 ${className}`}
     >
       soon
     </span>

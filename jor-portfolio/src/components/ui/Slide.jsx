@@ -4,7 +4,7 @@
  */
 export default function Slide({ id, label, backdrop, className = "", children }) {
   return (
-    <section id={id} aria-label={label} className="relative h-full w-full overflow-hidden bg-ink">
+    <section id={id} aria-label={label} className="relative h-full w-full overflow-hidden">
       {backdrop}
       <div className={`relative z-10 mx-auto h-full max-w-7xl px-6 pt-16 md:pl-16 md:pr-24 ${className}`}>{children}</div>
     </section>
